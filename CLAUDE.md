@@ -41,3 +41,4 @@ TypeScript ソースは `src/`、コンパイル出力は `dist/`。Electron の
 - `docs/03-ipc-communication.md` — IPC 通信の 3 パターン（invoke/handle, send/on, push）
 - `docs/04-sqlite-crud.md` — CRUD 全操作、プリペアドステートメント、トランザクション
 - `docs/05-menu-dialog.md` — ネイティブメニュー、ファイルダイアログ
+- `docs/06-typescript-and-database.md` — TypeScript と DB の関係、各レイヤーの役割
