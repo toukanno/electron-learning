@@ -14,13 +14,48 @@
       color: #cdd6f4;
     }
     h1 { color: #89b4fa; }
+    h2 { color: #a6e3a1; font-size: 1.1em; margin-top: 30px; }
     #info { background: #313244; padding: 16px; border-radius: 8px; margin-top: 20px; }
+    form { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    input {
+      padding: 8px 12px;
+      border: 1px solid #585b70;
+      border-radius: 6px;
+      background: #313244;
+      color: #cdd6f4;
+      font-size: 14px;
+    }
+    button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      background: #89b4fa;
+      color: #1e1e2e;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #74c7ec; }
+    .user-row {
+      padding: 8px 0;
+      border-bottom: 1px solid #45475a;
+      font-size: 14px;
+    }
+    #user-list { margin-top: 12px; }
   </style>
 </head>
 <body>
   <h1>Electron Learning</h1>
-  <p>Electron デスクトップアプリ開発の学習を始めましょう！</p>
+  <p>Electron + TypeScript + SQLite デスクトップアプリ</p>
   <div id="info"></div>
-  <script src="renderer.js"></script>
+
+  <h2>SQLite ユーザー管理</h2>
+  <form id="user-form">
+    <input type="text" id="name" placeholder="名前" required>
+    <input type="email" id="email" placeholder="メール" required>
+    <button type="submit">追加</button>
+  </form>
+  <div id="user-list"></div>
+
+  <script src="dist/renderer.js"></script>
 </body>
 </html>
