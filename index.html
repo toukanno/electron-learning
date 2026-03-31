@@ -16,7 +16,7 @@
     h1 { color: #89b4fa; }
     h2 { color: #a6e3a1; font-size: 1.1em; margin-top: 30px; }
     #info { background: #313244; padding: 16px; border-radius: 8px; margin-top: 20px; }
-    form { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    form { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; align-items: center; }
     input {
       padding: 8px 12px;
       border: 1px solid #585b70;
@@ -33,13 +33,43 @@
       color: #1e1e2e;
       font-weight: bold;
       cursor: pointer;
+      font-size: 13px;
     }
     button:hover { background: #74c7ec; }
+    .btn-cancel {
+      background: #585b70;
+      color: #cdd6f4;
+      display: none;
+    }
+    .btn-cancel:hover { background: #6c7086; }
     .user-row {
-      padding: 8px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
       border-bottom: 1px solid #45475a;
       font-size: 14px;
+      gap: 8px;
     }
+    .user-info { flex: 1; }
+    .user-date { color: #6c7086; font-size: 12px; }
+    .user-actions { display: flex; gap: 4px; }
+    .btn-edit {
+      background: #a6e3a1;
+      color: #1e1e2e;
+      padding: 4px 10px;
+      font-size: 12px;
+      border-radius: 4px;
+    }
+    .btn-edit:hover { background: #94e2d5; }
+    .btn-delete {
+      background: #f38ba8;
+      color: #1e1e2e;
+      padding: 4px 10px;
+      font-size: 12px;
+      border-radius: 4px;
+    }
+    .btn-delete:hover { background: #eba0ac; }
     #user-list { margin-top: 12px; }
   </style>
 </head>
@@ -52,7 +82,8 @@
   <form id="user-form">
     <input type="text" id="name" placeholder="名前" required>
     <input type="email" id="email" placeholder="メール" required>
-    <button type="submit">追加</button>
+    <button type="submit" id="submit-btn">追加</button>
+    <button type="button" id="cancel-btn" class="btn-cancel">キャンセル</button>
   </form>
   <div id="user-list"></div>
 
